@@ -1,0 +1,32 @@
+[
+  {
+    "nombre": "Ps5",
+    "prezo": 400.0,
+    "disponible": false,
+    "categorias": [
+      "Electronica",
+      "Gaming"
+    ],
+    "stock": 0,
+    "descripcion": "Consolas",
+    "proveedor": {
+      "nombre": "Sony",
+      "telefono": "222222222"
+    }
+  },
+  {
+    "nombre": "Xbox",
+    "prezo": 500.0,
+    "disponible": true,
+    "categorias": [
+      "Electronica",
+      "Gaming"
+    ],
+    "stock": 1,
+    "descripcion": "Consolas",
+    "proveedor": {
+      "nombre": "Sony",
+      "telefono": "222222222"
+    }
+  }
+]
